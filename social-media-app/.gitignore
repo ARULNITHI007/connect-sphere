@@ -1,0 +1,13 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Build files
+node_modules/
+target/
+dist/
+
+# IDE
+.idea/
+.vscode/
