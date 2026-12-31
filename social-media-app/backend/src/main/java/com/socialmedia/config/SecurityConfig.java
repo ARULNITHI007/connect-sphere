@@ -23,7 +23,8 @@ import org.springframework.context.annotation.*; import org.springframework.secu
 
   c.setAllowedOriginPatterns(List.of(
           "http://localhost:*",
-          "http://127.0.0.1:*"
+          "http://127.0.0.1:*",
+          "https://connect-sphere-sigma.vercel.app"
   ));
 
   c.setAllowedMethods(List.of(
